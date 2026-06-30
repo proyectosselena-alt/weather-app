@@ -14,3 +14,4 @@ for file in files:
     folder = get_folder(file)
     print(file, "→", folder)
 
+print("Git is working!")
